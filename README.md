@@ -14,8 +14,6 @@ irm https://raw.githubusercontent.com/bfactor-commonorbit/cocreation-installer/m
 curl -fsSL https://raw.githubusercontent.com/bfactor-commonorbit/cocreation-installer/main/install.sh | sh
 ```
 
-## First time
-
 **Repository owner (once per team):** run `cctl setup` to choose the team's repository and project board. Members cannot sign in until this is done.
 
 **Everyone else:**
